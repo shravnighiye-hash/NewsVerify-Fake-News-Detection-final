@@ -8,11 +8,11 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Model and vectorizer paths
 MODEL_PATH = os.path.join(
-    BASE_DIR, "Models", "logistic_regression.pkl"
+    BASE_DIR, "logistic_regression.pkl"
 )
 
 VECTORIZER_PATH = os.path.join(
-    BASE_DIR, "Models", "tfidf_vectorizer.pkl"
+    BASE_DIR, "tfidf_vectorizer.pkl"
 )
 
 # Load trained model
